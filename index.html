@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ticket Confirmation</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fefcf9;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 2rem 1rem;
+    }
+
+    .confirmation-check {
+      font-size: 2.5rem;
+      color: #28a745;
+    }
+
+    .ticket-box {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+
+    .verified-badge {
+      background-color: #f7ecd8;
+      color: #b0851d;
+      padding: 0.3rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 0.8rem;
+    }
+
+    .main-heading {
+      color: #d17b00;
+      font-weight: bold;
+    }
+
+    .event-title {
+      font-weight: bold;
+      font-size: 1.3rem;
+    }
+
+    .event-detail i {
+      color: #f4b400;
+    }
+
+    .btn-custom {
+      background-color: #d17b00;
+      color: white;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #b86a00;
+    }
+
+    .btn-outline-secondary {
+      border-radius: 5px;
+    }
+
+    @media (max-width: 576px) {
+      .ticket-box {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container text-center">
+    <div class="confirmation-check mb-3">
+      <i class="bi bi-check-circle-fill"></i>
+    </div>
+    <h5 class="text-uppercase">Hi, CYRUS MWEU</h5>
+    <h2 class="main-heading mb-2">You're All Set!</h2>
+    <p class="text-muted">Your ticket is valid. Get ready for an amazing experience!</p>
+
+    <div class="ticket-box mx-auto text-start">
+      <span class="verified-badge">VERIFIED TICKET</span>
+      <div class="event-title mb-3">Kenya VS Zambia</div>
+
+      <div class="event-detail mb-2">
+        <i class="bi bi-calendar-event me-2"></i> Sun, 17 Aug 2025 – 15:00:00
+      </div>
+
+      <div class="event-detail mb-4">
+        <i class="bi bi-geo-alt me-2"></i> Venue: Moi International Sport Center
+      </div>
+
+      <p class="mb-3">Need help? <a href="#">Contact Support</a></p>
+
+      <div class="d-flex flex-wrap gap-2">
+        <button class="btn btn-outline-secondary">Share</button>
+        <button class="btn btn-custom">Get Directions</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</body>
+</html>
